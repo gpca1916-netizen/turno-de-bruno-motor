@@ -1,0 +1,29 @@
+# El repo es para codigo y documentacion. No subir artefactos de Blender ni renders.
+
+# Archivos de Blender
+*.blend
+*.blend1
+*.blend2
+*.glb
+
+# Renders e imagenes
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+*_log.txt
+log*.txt
+
+# Carpetas de salida de los scripts
+out/
+out_anim/
+out3/
+**/out/
+**/out_anim/
+**/out3/
+
+# Basura del sistema
+.DS_Store
+Thumbs.db
