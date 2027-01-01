@@ -2,10 +2,10 @@
 
 Repositorio del motor de producción de Turno de Bruno (canal de YouTube y TikTok de Christian Gómez, @elturno_de_bruno).
 
-Aquí viven las reglas, la mecánica, los documentos de producción y el código del muñeco y escena 3D, para tenerlo seguro en internet. El proyecto local está en la PC (DESKTOP-DVN6HMS):
+Aquí viven las reglas, la mecánica, los documentos de producción y el portero de herramientas, para tenerlo seguro en internet. El código del muñeco 3D y las utilidades viven en la PC (DESKTOP-DVN6HMS):
 
 - `C:\Users\GOMEZ\Documents\Buffy\turno-de-bruno\` (proyecto, guiones, voz, videos, renders)
-- `C:\Users\GOMEZ\Documents\Buffy\bruno3d\v2\` (muñeco 3D y animación)
+- `C:\Users\GOMEZ\Documents\Buffy\bruno3d\v2\` (muñeco 3D v0.02 y animación; p0_build2.py, p1_anim_b.py, anim_part.py)
 - `C:\Users\GOMEZ\Documents\Buffy\herramientas\` (ver_video.py, canal.py, videos analizados)
 - `C:\Users\GOMEZ\Documents\Buffy\ops\` (buffy.ps1, read.ps1, logs)
 
@@ -17,10 +17,8 @@ Aquí viven las reglas, la mecánica, los documentos de producción y el código
 | `docs/FORMULA_VIDEOS.md` | Estudio de los videos que Christian señaló como referencia. Solo inspiración de estructura. |
 | `docs/MECANICA_CORPORAL.md` | Reglas de movimiento con peso, fases del levantamiento y checks automáticos. |
 | `docs/HERRAMIENTAS.md` | Catálogo vivo de herramientas y equipos. |
-| `docs/CALENDARIO_VIDEOS.md` | Lista detallada de videos: largos de 7+ min y Shorts de 30 s. |
-| `motor/bruno3d/` | Constructor del muñeco, animación y partes, versión 3D low-poly. |
-| `herramientas/` | Lector de video, catálogo de canal y limpieza de PC. |
-| `skills/portero.md` | Skill portero de herramientas. |
+| `docs/CALENDARIO_VIDEOS.md` | Lista detallada de videos: 12 largos de 7+ min y 24 Shorts de 30 a 60 s. |
+| `skills/portero.md` | Skill portero de herramientas, guardada también en la cuenta de Buffy. |
 
 ## Orden fijo de cada video
 
